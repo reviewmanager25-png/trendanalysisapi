@@ -1401,7 +1401,7 @@ def generate_mock_data():
 # API ENDPOINTS
 # =============================================================================
 
-@app.get("/")
+@app.get("/api/health")
 async def root():
     return {"message": "Revulog Intelligence Engine", "version": "5.0 (Production)", "tests_passed": "33/33"}
 
